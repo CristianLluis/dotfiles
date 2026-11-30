@@ -32,6 +32,7 @@ export HOMEBREW_BUNDLE_DUMP_NO_VSCODE=true
 HF_BREWFILES=(
     $HOME/repos/dotfiles/Brewfile
     $HOME/repos/dotfiles/histify/brew/Brewfile
+    $HOME/repos/dotfiles/histify/brew/Brewfile-sbx
 )
 BREW_PREFIX=$(brew --prefix)
 
@@ -225,3 +226,6 @@ cstroke() {
 # ==============================================
 
 export PATH="$HOME/repos/karpenter/bin:$PATH"
+
+# Docker sandboxes: one command per checkout in ~/sandboxes, with completion
+for f in ~/sandboxes/*/bin/sandbox.zsh(N); do source $f; done
